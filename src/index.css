@@ -1,0 +1,255 @@
+/* App.css for App.jsx, Login.jsx, Register.jsx */
+
+body {
+	margin: 0;
+	font-family: 'Segoe UI', Arial, sans-serif;
+	background: #f5f6fa;
+	color: #222;
+}
+
+.app-container {
+	max-width: 900px;
+	margin: 40px auto;
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+	padding: 32px;
+}
+
+nav {
+	background: #3742fa;
+	padding: 16px 0;
+	text-align: center;
+	margin-bottom: 32px;
+	border-radius: 8px;
+	box-shadow: 0 1px 8px rgba(55,66,250,0.08);
+}
+
+nav a {
+	color: #fff;
+	text-decoration: none;
+	margin: 0 18px;
+	font-size: 1.1rem;
+	font-weight: 500;
+	transition: color 0.2s;
+}
+
+nav a:hover {
+	color: #ffdd59;
+}
+
+nav a.active {
+	color: #ffdd59;
+	text-decoration: underline;
+}
+
+hr {
+	border: none;
+	border-top: 1px solid #eee;
+	margin: 24px 0;
+}
+
+/* Login.jsx styles */
+.Third-div {
+	max-width: 400px;
+	margin: 40px auto;
+	background: #fff;
+	border-radius: 10px;
+	box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+	padding: 32px 24px;
+	text-align: center;
+}
+
+.Third-div h1 {
+	color: #3742fa;
+	margin-bottom: 24px;
+}
+
+.Third-div input[type="text"],
+.Third-div input[type="password"] {
+	width: 90%;
+	padding: 10px;
+	margin-bottom: 16px;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+	font-size: 1rem;
+	outline: none;
+	transition: border 0.2s;
+}
+
+.Third-div input:focus {
+	border-color: #3742fa;
+}
+
+.Third-div button {
+	background: #3742fa;
+	color: #fff;
+	border: none;
+	border-radius: 6px;
+	padding: 10px 24px;
+	font-size: 1rem;
+	cursor: pointer;
+	margin-top: 12px;
+	transition: background 0.2s;
+}
+
+.Third-div button:hover {
+	background: #2f3542;
+}
+
+.Third-div a {
+	display: block;
+	margin-top: 18px;
+	color: #3742fa;
+	text-decoration: none;
+	font-size: 0.98rem;
+}
+
+.Third-div a:hover {
+	text-decoration: underline;
+	color: #ffdd59;
+}
+
+/* Register.jsx styles */
+.Second-Component {
+	max-width: 400px;
+	margin: 40px auto;
+	background: #fff;
+	border-radius: 10px;
+	box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+	padding: 32px 24px;
+	text-align: center;
+}
+
+.Second-Component input[type="text"],
+.Second-Component input[type="password"] {
+	width: 90%;
+	padding: 10px;
+	margin-bottom: 16px;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+	font-size: 1rem;
+	outline: none;
+	transition: border 0.2s;
+}
+
+.Second-Component input:focus {
+	border-color: #3742fa;
+}
+
+.Second-Component button {
+	background: #3742fa;
+	color: #fff;
+	border: none;
+	border-radius: 6px;
+	padding: 10px 24px;
+	font-size: 1rem;
+	cursor: pointer;
+	margin-top: 12px;
+	transition: background 0.2s;
+}
+
+.Second-Component button:hover {
+	background: #2f3542;
+}
+
+.Second-Component a {
+	display: block;
+	margin-top: 18px;
+	color: #3742fa;
+	text-decoration: none;
+	font-size: 0.98rem;
+}
+
+.Second-Component a:hover {
+	text-decoration: underline;
+	color: #ffdd59;
+}
+/* App.css for App.jsx navigation and layout */
+
+body {
+	margin: 0;
+	font-family: 'Segoe UI', Arial, sans-serif;
+	background: #f5f6fa;
+	color: #222;
+}
+
+.app-container {
+	max-width: 900px;
+	margin: 40px auto;
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+	padding: 32px;
+}
+
+nav {
+	background: #3742fa;
+	padding: 16px 0;
+	text-align: center;
+	margin-bottom: 32px;
+	border-radius: 8px;
+	box-shadow: 0 1px 8px rgba(55,66,250,0.08);
+}
+
+nav a {
+	color: #fff;
+	text-decoration: none;
+	margin: 0 18px;
+	font-size: 1.1rem;
+	font-weight: 500;
+	transition: color 0.2s;
+}
+
+nav a:hover {
+	color: #ffdd59;
+}
+
+nav a.active {
+	color: #ffdd59;
+	text-decoration: underline;
+}
+
+hr {
+	border: none;
+	border-top: 1px solid #eee;
+	margin: 24px 0;
+}
+/* App.css - Modern clean template */
+
+body {
+	margin: 0;
+	padding: 0;
+	font-family: 'Segoe UI', Arial, sans-serif;
+	background: #f5f6fa;
+	color: #222;
+}
+
+.app-container {
+	max-width: 900px;
+	margin: 40px auto;
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+	padding: 32px;
+}
+
+h1, h2, h3 {
+	color: #3742fa;
+	margin-bottom: 16px;
+}
+
+button {
+	background: #3742fa;
+	color: #fff;
+	border: none;
+	border-radius: 6px;
+	padding: 10px 20px;
+	font-size: 1rem;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+
+button:hover {
+	background: #2f3542;
+}
